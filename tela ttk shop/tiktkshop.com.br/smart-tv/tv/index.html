@@ -1,0 +1,980 @@
+﻿<!DOCTYPE html><html lang="pt-br"><head>
+  <meta charset="UTF-8">
+  <title>Televisão Smart 40 Polegadas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind -->
+  <script src="../3.4.17"></script>
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
+  <script src="js/swiper-bundle.min.js"></script>
+  <script src="../feather-icons@4.29.2/dist/feather.min.js"></script>
+
+  <style>
+
+    body, html {
+      overflow-x: hidden!important;
+    }
+
+
+    .swiper-slide-thumb-active {
+      border: 2px solid #06b6d4; /* cyan-500 */
+      border-radius: 8px;
+    }
+
+    .swiper-pagination {
+      display: none;
+    }
+
+    body {
+      background-color: #fff!important;
+    }
+
+    .reviews-section {
+      padding: 16px;
+    }
+
+    .reviews-header {
+      display: flex;
+      justify-content: between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .reviews-title {
+      font-family: 'TikTokFont', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .reviews-rating {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .rating-big {
+      font-family: 'TikTokDisplayFont', sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .stars {
+      color: #ffc107;
+      font-size: 16px;
+    }
+
+
+    .review-item {
+      border-bottom: 1px solid #f0f0f0;
+      padding: 16px 0;
+    }
+
+    .review-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .review-stars {
+      color: #ffc107;
+      font-size: 14px;
+      margin: 4px 0;
+    }
+
+    .review-variant {
+      color: #666;
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+
+    .review-text {
+      font-size: 14px;
+      line-height: 1.4;
+      margin-bottom: 12px;
+    }
+
+    .review-images {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+
+    .review-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      cursor: default;
+      user-select: none;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+    }
+
+
+    .review-image {
+      aspect-ratio: 1;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .review-image {
+      aspect-ratio: 1;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .review-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #ddd;
+    }
+
+    .tab-active::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      height: 2px;
+      width: 100%;
+      background-color: black;
+    }
+
+    /* Animações e efeitos modernos */
+    .hover-lift {
+      transition: transform 0.2s ease-in-out;
+    }
+    
+    .hover-lift:hover {
+      transform: translateY(-2px);
+    }
+
+    .gradient-text {
+      background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .glass-effect {
+      background: rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .pulse-animation {
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body class="bg-gray-100">
+
+  <div id="ewqewqewq" style="border-bottom: solid 0px #8d8d8d40;">
+    <img src="4932e81a-bb72-4840-9d4d-96b9f201a0d4.jfif" style="width: 100%; margin-bottom: 0em;">
+  </div>
+
+
+  <!-- Banner Principal -->
+  <div class="relative">
+    <div class="swiper main-swiper">
+      <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="images/airfry1.avif" class="w-full"></div><div class="swiper-slide"><img src="images/airfry2.avif" class="w-full"></div><div class="swiper-slide"><img src="images/airfry3.avif" class="w-full"></div><div class="swiper-slide"><img src="images/airfry4.avif" class="w-full"></div><div class="swiper-slide"><img src="images/airfry5.avif" class="w-full"></div><div class="swiper-slide"><img src="images/airfry6.avif" class="w-full"></div><div class="swiper-slide"><img src="images/airfry7.avif" class="w-full"></div><div class="swiper-slide"><img src="images/airfry8.avif" class="w-full"></div><div class="swiper-slide"><img src="images/airfry9.avif" class="w-full"></div>
+        </div>
+
+      <!-- Setas -->
+      <div class="swiper-button-next text-white"></div>
+      <div class="swiper-button-prev text-white"></div>
+
+      <!-- Contador -->
+      <div class="absolute bottom-3 right-3 bg-black/60 text-white text-xs px-3 py-1 rounded-full z-10" id="counter">1/9</div>
+
+      <!-- Bolinhas -->
+      <div class="swiper-pagination !bottom-1 !text-center"></div>
+    </div>
+  </div>
+
+  <!-- Miniaturas -->
+  <div class="px-4 pb-4 pt-2" style="display: none;">
+    <div class="swiper thumb-swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide w-16 h-16"><img src="images/imageye___-_imgi_7_br-11134207-81z1k-mehrx806zt37d1.jpg" class="w-full h-full object-cover rounded"></div><div class="swiper-slide w-16 h-16"><img src="https://diavanceoficial.shop/bike/images/68929f470ff5b_169426-300-300.webp" class="w-full h-full object-cover rounded"></div><div class="swiper-slide w-16 h-16"><img src="https://diavanceoficial.shop/bike/images/68929f471007a_169565-300-300.webp" class="w-full h-full object-cover rounded"></div><div class="swiper-slide w-16 h-16"><img src="https://diavanceoficial.shop/bike/images/68929f4710191_169866-300-300.webp" class="w-full h-full object-cover rounded"></div><div class="swiper-slide w-16 h-16"><img src="https://diavanceoficial.shop/bike/images/68929f4710243_169905-300-300.webp" class="w-full h-full object-cover rounded"></div><div class="swiper-slide w-16 h-16"><img src="https://diavanceoficial.shop/bike/images/68929f471036a_170431-300-300.webp" class="w-full h-full object-cover rounded"></div><div class="swiper-slide w-16 h-16"><img src="https://diavanceoficial.shop/bike/images/68929f471041e_182966-300-300.webp" class="w-full h-full object-cover rounded"></div><div class="swiper-slide w-16 h-16"><img src="https://diavanceoficial.shop/bike/images/68929f4710511_183021-300-300%20%281%29.webp" class="w-full h-full object-cover rounded"></div>
+      </div>
+    </div>
+  </div>
+
+  <style>
+  .group:hover .group-hover\:text-blue-700 {
+      color: #333;
+  }
+  </style>
+
+  <div class="bg-white mx-auto rounded-xl shadow-xl border border-gray-200 text-[13px] hover-lift" style="margin-bottom: 0em; border-radius: 16px;">
+
+    <!-- TOPO LARANJA -->
+    <div class="bg-gradient-to-br from-pink-500 via-red-500 to-orange-500 pt-2 pb-1 text-white shadow-lg" style="padding: 1em 1em; padding-bottom: 0em; padding-top: 1.3em; background: linear-gradient(135deg, #ff6b6b, #ff8e53, #ff6b35);">
+      <div class="flex justify-between items-start">
+        <div class="leading-tight">
+
+          <p class="text-2xl font-bold leading-none" style="display: inline-flex; align-items: center;">R$ 78,90 <svg style="margin-left: 0.3em; margin-top: 0.1em;" fill="none" height="20" viewbox="0 0 18 18" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M2.25 7.3123V3.5998C2.25 3.42078 2.32112 3.24909 2.4477 3.12251C2.57429 2.99592 2.74598 2.9248 2.925 2.9248H15.075C15.254 2.9248 15.4257 2.99592 15.5523 3.12251C15.6789 3.24909 15.75 3.42078 15.75 3.5998V7.3123C15.3024 7.3123 14.8732 7.49009 14.5568 7.80656C14.2403 8.12303 14.0625 8.55225 14.0625 8.9998C14.0625 9.44736 14.2403 9.87658 14.5568 10.193C14.8732 10.5095 15.3024 10.6873 15.75 10.6873V14.3998C15.75 14.5788 15.6789 14.7505 15.5523 14.8771C15.4257 15.0037 15.254 15.0748 15.075 15.0748H2.925C2.74598 15.0748 2.57429 15.0037 2.4477 14.8771C2.32112 14.7505 2.25 14.5788 2.25 14.3998V10.6873C2.69755 10.6873 3.12677 10.5095 3.44324 10.193C3.75971 9.87658 3.9375 9.44736 3.9375 8.9998C3.9375 8.55225 3.75971 8.12303 3.44324 7.80656C3.12677 7.49009 2.69755 7.3123 2.25 7.3123ZM10.35 4.2748H3.6V6.2782C4.10707 6.5295 4.53384 6.91746 4.83222 7.39834C5.13059 7.87921 5.28869 8.43388 5.28869 8.9998C5.28869 9.56573 5.13059 10.1204 4.83222 10.6013C4.53384 11.0821 4.10707 11.4701 3.6 11.7214V13.7248H10.35V4.2748ZM11.7 4.2748V13.7248H14.4V11.7214C13.8929 11.4701 13.4662 11.0821 13.1678 10.6013C12.8694 10.1204 12.7113 9.56573 12.7113 8.9998C12.7113 8.43388 12.8694 7.87921 13.1678 7.39834C13.4662 6.91746 13.8929 6.5295 14.4 6.2782V4.2748H11.7Z" fill="white"></path></svg></p>
+
+          <div style="display: inline-flex">
+            <p class="line-through text-sm text-orange-200" style="display: inline-flex; align-items: center!important;">R$ 559,90</p>
+            <p style="margin-left: 0.5em; padding: 0.3em 0.6em; border-radius: 25px; background: linear-gradient(45deg, #ff4757, #ff3838); box-shadow: 0 2px 8px rgba(255, 71, 87, 0.3); font-weight: 700;">Economize 82%</p>
+          </div>
+
+        </div>
+        <div class="text-xs font-semibold" style="text-transform: uppercase;  text-align: right; width: 70%; display: inline-flex; justify-content: flex-end;"><svg class="h-[1.2em] w-[1.2em]" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg> Oferta Relâmpago</div>
+      </div>
+      <div class="flex justify-between items-center text-xs mt-1" style="margin-top: 0rem;">
+        <p style="visibility: hidden;">Economize até 71%</p>
+        <p id="countdown" class="bg-white text-red-600 font-bold px-3 py-1 rounded-full text-[11px] shadow-lg" style="text-transform: uppercase; margin-top: -4.2em; background: linear-gradient(45deg, #ffffff, #f8f9fa); border: 2px solid #ff4757;">
+          Termina em 00:05:00
+        </p>
+      </div>
+
+      <script>
+        let totalSeconds = 300; // 5 minutos
+
+        function formatTime(seconds) {
+          const mins = Math.floor(seconds / 60).toString().padStart(2, '0');
+          const secs = (seconds % 60).toString().padStart(2, '0');
+          return "Termina em 00:" + mins + ":" + secs;
+        }
+
+        const countdownEl = document.getElementById('countdown');
+        countdownEl.textContent = formatTime(totalSeconds);
+
+        const interval = setInterval(() => {
+          totalSeconds--;
+
+          if (totalSeconds <= 0) {
+            clearInterval(interval);
+            countdownEl.textContent = "Oferta encerrada";
+            countdownEl.classList.remove("text-orange-600");
+            countdownEl.classList.add("text-red-600");
+          } else {
+            countdownEl.textContent = formatTime(totalSeconds);
+          }
+        }, 1000);
+      </script>
+    </div>
+
+    <!-- DESCONTO EXTRA -->
+    <div class="flex gap-2 px-2" style="margin-top: 1em;">
+      <span class="text-xs font-bold px-3 py-1 rounded-full shadow-md" style="background: linear-gradient(45deg, #ff0050, #ff0050); color: white; border-radius: 20px;">Economize R$ 460,00</span>
+      <span class="text-xs font-bold px-3 py-1 rounded-full shadow-md" style="background: linear-gradient(45deg, #ff0050, #ff0050); color: white; border-radius: 20px;">Economize 82%</span>
+    </div>
+
+    <!-- TÍTULO -->
+    <div class="px-3 pt-3">
+      <p class="text-gray-800 font-medium leading-snug text-[18px]">
+        <span class="promo-do-mes" style="display: inline-block; background: linear-gradient(45deg, #ff6b6b, #ff8e53); padding: 4px 8px; border-radius: 12px; font-weight: bold; font-size: 11px; color: white; margin-right: 8px; box-shadow: 0 2px 6px rgba(255, 107, 107, 0.3);">🔥 Promo do Mês</span> Smart TV 40” Philco Roku TV LED Dolby Audio
+
+      </p>
+    </div>
+
+    <!-- AVALIAÇÃO -->
+    <div class="px-3 mt-1 flex items-center gap-1 text-gray-600 text-[12px]">
+      <div class="flex items-center bg-yellow-50 px-2 py-1 rounded-full">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-yellow-500" viewbox="0 0 24 24" fill="currentColor">
+          <path d="M12 17.27L18.18 21l-1.63-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.45 4.73L5.82 21z"></path>
+        </svg>
+        <span class="font-bold text-yellow-600 ml-1">4.8</span>
+      </div>
+      <span class="font-semibold text-gray-700">(1.2k)</span>
+      <span class="mx-1 text-gray-400">•</span>
+      <span class="bg-green-50 text-green-700 px-2 py-1 rounded-full text-xs font-semibold">8.5k vendidos</span>
+    </div>
+
+    <hr style="margin-top: 1.5em; margin-bottom: 1.5em;">
+
+    <!-- FRETE -->
+    <div class="px-3 mt-3 text-gray-800 text-[16px] flex items-start gap-3">
+      <div class="bg-blue-50 p-2 rounded-full">
+        <img src="images/truck-line-2.svg" class="w-5 h-5">
+      </div>
+      <div>
+        <span class="inline-block bg-gradient-to-r from-green-400 to-green-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">
+          🚚 Frete grátis
+        </span>
+        <p style="display: none;" class="text-gray-600 text-xs mt-1" id="entrega">Receba em até 15 dias</p>
+        <p class="text-gray-600 text-xs mt-1">Receba em até 15 dias</p>
+        <p class="text-gray-400 text-[11px] line-through">Taxa de envio: R$ 9,60</p>
+      </div>
+    </div>
+
+
+    <script>
+      const meses = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+
+      const hoje = new Date();
+      const amanha = new Date();
+      amanha.setDate(hoje.getDate() + 1);
+
+      const dia = amanha.getDate();
+      const mes = meses[amanha.getMonth()];
+
+      document.getElementById('entrega').innerText = 'Receba de '+dia+' de '+mes+' - '+dia+' de '+mes+'';
+    </script>
+
+    <!-- DEVOLUÇÃO -->
+    <div class="px-3 mt-3 mb-4 text-gray-800 text-[16px] flex items-start gap-3">
+      <div class="bg-purple-50 p-2 rounded-full">
+        <img src="images/shield-check-line-2.svg" class="w-5 h-5">
+      </div>
+      <div>
+        <p class="text-gray-600 text-xs leading-tight">
+          <span class="bg-purple-100 text-purple-700 px-2 py-1 rounded-full text-xs font-semibold">🛡️ Devoluções gratuitas em 7 dias</span><br>
+          <span class="text-gray-500">Cancelamento fácil</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tabs -->
+  <div class="flex border-b border-gray-200 text-sm font-medium space-x-6 mb-4" style="background-color: #fff!important; margin-top: 2em; display: none;">
+    <button class="relative px-4 py-2 text-black font-semibold tab-button tab-active" data-tab="tab1">
+      Visão geral
+    </button>
+    <button class="relative px-4 py-2 text-gray-500 hover:text-black tab-button" data-tab="tab2">
+      Descrição
+    </button>
+  </div>
+
+  <!-- Conteúdo das abas -->
+  <div id="tab1" class="tab-content">
+
+    <div class="max-w-md mx-auto bg-white p-4 rounded shadow" style="display: none;">
+      <div class="flex justify-between font-medium mb-2">
+        <span>Selecionar opções</span>
+        <span class="text-gray-500" style="font-size: 0.8em; color: #000;">Quantidade</span>
+      </div>
+
+      <div id="option-list" class="flex flex-wrap gap-2" style="justify-content: space-evenly;">
+
+        <div class="relative">
+          <!-- Opção ATIVA (disponível) -->
+          <button class="option-btn bg-emerald-400 text-white font-semibold px-4 py-2 rounded-md text-xs shadow" data-status="available">
+            262
+          </button>
+          <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-gray-400 text-white text-[8px] px-2 py-0.5 rounded-full font-semibold">Disponível</span>
+        </div>
+
+        <!-- Opções ESGOTADAS -->
+        <div class="relative">
+          <button class="option-btn bg-gray-100 text-gray-400 px-4 py-2 rounded-md text-xs cursor-not-allowed" data-status="soldout">
+            24
+          </button>
+          <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-pink-400 text-white text-[8px] px-2 py-0.5 rounded-full font-semibold">Esgotado</span>
+        </div>
+
+        <div class="relative">
+          <button class="option-btn bg-gray-100 text-gray-400 px-4 py-2 rounded-md text-xs cursor-not-allowed" data-status="soldout">
+            48
+          </button>
+          <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-pink-400 text-white text-[8px] px-2 py-0.5 rounded-full font-semibold">Esgotado</span>
+        </div>
+
+        <div class="relative">
+          <button class="option-btn bg-gray-100 text-gray-400 px-4 py-2 rounded-md text-xs cursor-not-allowed" data-status="soldout">
+            60
+          </button>
+          <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-pink-400 text-white text-[8px] px-2 py-0.5 rounded-full font-semibold">Esgotado</span>
+        </div>
+
+        <div class="relative">
+          <button class="option-btn bg-gray-100 text-gray-400 px-4 py-2 rounded-md text-xs cursor-not-allowed" data-status="soldout">
+            80
+          </button>
+          <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-pink-400 text-white text-[8px] px-2 py-0.5 rounded-full font-semibold">Esgotado</span>
+        </div>
+
+        <div class="relative">
+          <button class="option-btn bg-gray-100 text-gray-400 px-4 py-2 rounded-md text-xs cursor-not-allowed" data-status="soldout">
+            100
+          </button>
+          <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-pink-400 text-white text-[8px] px-2 py-0.5 rounded-full font-semibold">Esgotado</span>
+        </div>
+      </div>
+
+      <!-- Alerta HTML -->
+      <div id="alert-msg" class="mt-4 text-red-600 text-xs font-medium hidden">
+        Produto esgotado. Escolha uma opção disponível.
+      </div>
+    </div>
+
+    <script>
+      const buttonsx = document.querySelectorAll('.option-btn');
+      const alert = document.getElementById('alert-msg');
+
+      buttonsx.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const status = btn.getAttribute('data-status');
+
+          if (status === 'available') {
+            alert.classList.add('hidden');
+            // Remove seleção anterior
+            buttonsx.forEach(b => b.classList.remove('bg-emerald-400', 'text-white', 'font-semibold', 'shadow'));
+            // Aplica estilo de ativo
+            btn.classList.add('bg-emerald-600', 'text-white', 'font-semibold', 'shadow');
+          } else {
+            alert.classList.remove('hidden');
+          }
+        });
+      });
+    </script>
+
+    <section class="reviews-section bg-gradient-to-br from-yellow-50 to-orange-50 p-6 rounded-2xl mx-4 mb-6 shadow-lg" style="margin-top: 0em;">
+      <div class="reviews-header mb-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xl font-bold text-gray-800 flex items-center">
+            <span class="bg-gradient-to-r from-yellow-400 to-orange-500 text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3">⭐</span>
+            Avaliações dos Clientes
+          </h2>
+          <span class="bg-gradient-to-r from-blue-500 to-purple-500 text-white px-3 py-1 rounded-full text-sm font-bold">1.2k avaliações</span>
+        </div>
+      </div>
+      <div class="reviews-rating bg-white p-4 rounded-xl shadow-md mb-6">
+        <div class="flex items-center justify-center">
+          <span class="rating-big text-4xl font-bold bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">4.8</span>
+          <span class="text-2xl text-gray-600 ml-2">/5</span>
+          <div class="ml-4">
+            <span class="stars text-2xl">⭐⭐⭐⭐⭐</span>
+            <p class="text-sm text-gray-600 mt-1">Excelente qualidade</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-item bg-white p-4 rounded-xl shadow-md mb-4 hover-lift">
+    <div class="review-header mb-3">
+        <div class="review-avatar w-12 h-12 border-2 border-blue-200">
+            <img alt="Lucas Souza" src="https://tiktkshop.com.br/smart-tv/tv/images/6892a699017a7_Imagem%20do%20WhatsApp%20de%202025-07-25%20%C3%83%C2%A0(s)%2003.52.25_cef63b27.jpg" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+        </div>
+        <div style="display: flex; flex-direction: column; margin-left: 12px;">
+            <span class="review-name font-semibold text-gray-800">Lucas Souza</span>
+            <span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs font-medium">há 5 horas</span>
+        </div>
+    </div>
+    <div class="review-stars mb-2 text-yellow-500">⭐⭐⭐⭐⭐</div>
+    <div class="review-text text-gray-700 leading-relaxed">Achei essa uma excelente TV, em quase todos os sentidos, a única ressalva é em relação ao som dela, me pareceu um pouco baixo, mesmo aumentando a graduação do som no controle remoto!</div>
+    <div class="review-images mt-3"><div class="review-image">
+  <img alt="Review photo 1" src="images/avalie1.jpg" style="opacity: 1; transition: opacity 0.3s ease-in-out; border-radius: 8px;">
+</div></div>
+</div><div class="review-item bg-white p-4 rounded-xl shadow-md mb-4 hover-lift">
+    <div class="review-header mb-3">
+        <div class="review-avatar w-12 h-12 border-2 border-blue-200">
+            <img alt=" Joel Lima" src="images/6892a74086352_luis.jpg" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+        </div>
+        <div style="display: flex; flex-direction: column; margin-left: 12px;">
+            <span class="review-name font-semibold text-gray-800"> Joel Lima</span>
+            <span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs font-medium">há 3 horas</span>
+        </div>
+    </div>
+    <div class="review-stars mb-2 text-yellow-500">⭐⭐⭐⭐⭐</div>
+    <div class="review-text text-gray-700 leading-relaxed">Melhor investimento! Valor acessível, ótima qualidade, resolução excelente, volume perfeito e a entrega foi super rápida! Estou muito satisfeita com a minha aquisição.
+</div>
+    <div class="review-images mt-3"><div class="review-image">
+  <img alt="Review photo 1" src="images/avalie2.jpg" style="opacity: 1; transition: opacity 0.3s ease-in-out; border-radius: 8px;">
+</div></div>
+</div><div class="review-item bg-white p-4 rounded-xl shadow-md mb-4 hover-lift">
+    <div class="review-header mb-3">
+        <div class="review-avatar w-12 h-12 border-2 border-blue-200">
+            <img alt="Carlos Santos" src="images/6892a78fb7dec_Carlos-Silva.jpg" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+        </div>
+        <div style="display: flex; flex-direction: column; margin-left: 12px;">
+            <span class="review-name font-semibold text-gray-800">Carlos Santos</span>
+            <span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs font-medium">há 2 horas</span>
+        </div>
+    </div>
+    <div class="review-stars mb-2 text-yellow-500">⭐⭐⭐⭐⭐</div>
+    <div class="review-text text-gray-700 leading-relaxed">Só o controle que achei frágil. Mais a Tv em si é muito boa e bem alta.
+</div>
+    <div class="review-images mt-3"><div class="review-image">
+  <img alt="Review photo 1" src="images/avalie3.jpg" style="opacity: 1; transition: opacity 0.3s ease-in-out; border-radius: 8px;">
+</div></div>
+</div><div class="review-item bg-white p-4 rounded-xl shadow-md mb-4 hover-lift">
+    <div class="review-header mb-3">
+        <div class="review-avatar w-12 h-12 border-2 border-blue-200">
+            <img alt=" Fernanda Oliveira" src="https://tiktkshop.com.br/smart-tv/tv/images/6892a7c304bdc_Imagem%20do%20WhatsApp%20de%202025-07-25%20%C3%83%C2%A0(s)%2001.25.43_f96d7c05.jpg" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+        </div>
+        <div style="display: flex; flex-direction: column; margin-left: 12px;">
+            <span class="review-name font-semibold text-gray-800"> Fernanda Oliveira</span>
+            <span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs font-medium">há 1 horas</span>
+        </div>
+    </div>
+    <div class="review-stars mb-2 text-yellow-500">⭐⭐⭐⭐⭐</div>
+    <div class="review-text text-gray-700 leading-relaxed">A TV é linda, a imagem muito boa, instalação fácil, leve, borda super fina, atendeu todas as expectativas. Adorei.</div>
+    <div class="review-images mt-3"><div class="review-image">
+  <img alt="Review photo 1" src="images/avalie4.jpg" style="opacity: 1; transition: opacity 0.3s ease-in-out; border-radius: 8px;">
+</div></div>
+</div>
+
+      <div class="bg-white p-4 rounded-xl shadow-md">
+        <div class="text-lg font-bold text-gray-800 mb-4 flex items-center">
+          <span class="bg-gradient-to-r from-purple-500 to-pink-500 text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3">📊</span>
+          Estatísticas da Loja
+        </div>
+        <div id="lones" class="flex flex-wrap gap-3">
+          <span class="flex items-center gap-2 bg-gradient-to-r from-blue-50 to-blue-100 text-blue-700 px-4 py-2 rounded-full font-medium shadow-sm">
+            <svg fill="currentColor" height="16" viewbox="0 0 24 24" width="16">
+              <path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"></path>
+            </svg>
+            📸 Inclui imagens (52)
+          </span>
+          <span class="flex items-center gap-2 bg-gradient-to-r from-yellow-50 to-yellow-100 text-yellow-700 px-4 py-2 rounded-full font-medium shadow-sm">
+            <span class="text-yellow-600 font-bold">5</span>
+            <svg fill="currentColor" height="16" viewbox="0 0 24 24" width="16">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+            </svg>
+            ⭐ (155)
+          </span>
+          <span class="flex items-center gap-2 bg-gradient-to-r from-orange-50 to-orange-100 text-orange-700 px-4 py-2 rounded-full font-medium shadow-sm">
+            <span class="text-orange-600 font-bold">4</span>
+            <svg fill="currentColor" height="16" viewbox="0 0 24 24" width="16">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+            </svg>
+            ⭐ (22)
+          </span>
+        </div>
+      </div>
+
+      <style>
+      #lones span {
+      font-size: 0.75em;
+      border-radius: 5px!important;
+    }
+      </style>
+
+      
+    </section>
+  </div>
+
+  <div class="flex items-center justify-between border p-4 rounded w-full max-w-md mx-auto mt-10 bg-white" style="margin-top: -0em; border: solid 10px #dddddd75; border-radius: 0px; border-left: 0px; border-right: 0px;">
+    <div class="flex items-center">
+      <img src="images/br-11134216-7r98o-lvde2bjk1in421@resize_w80_nl.webp" class="w-12 h-12 rounded-full border" alt="Logo">
+      <div class="ml-3">
+        <p class="font-semibold text-gray-800" style="color: #000; font-weight: 500;">Tech Store</p>
+        <p class="text-sm text-gray-500">156 produtos</p>
+      </div>
+    </div>
+    <button style="font-weight: 500; color: #000;" id="seguirBtn" class="bg-gray-100 text-gray-700 px-4 py-1 text-sm rounded hover:bg-gray-200 transition">
+      Seguir
+    </button>
+  </div>
+
+  <script>
+    const seguirBtn = document.getElementById('seguirBtn');
+    const key = 'seguiu_karla_bella';
+
+    // Carrega estado do localStorage
+    if (localStorage.getItem(key) === '1') {
+      seguirBtn.textContent = 'Seguindo';
+      seguirBtn.classList.remove('bg-gray-100', 'text-gray-700');
+      seguirBtn.classList.add('bg-gray-100', 'text-gray-700');
+    }
+
+    seguirBtn.addEventListener('click', () => {
+      const seguindo = localStorage.getItem(key) === '1';
+
+      if (seguindo) {
+        localStorage.removeItem(key);
+        seguirBtn.textContent = 'Seguir';
+        seguirBtn.classList.remove('bg-gray-100', 'text-gray-700');
+        seguirBtn.classList.add('bg-gray-100', 'text-gray-700');
+      } else {
+        localStorage.setItem(key, '1');
+        seguirBtn.textContent = 'Seguindo';
+        seguirBtn.classList.remove('bg-gray-100', 'text-gray-700');
+        seguirBtn.classList.add('bg-gray-100', 'text-gray-700');
+      }
+    });
+  </script>
+
+  <div id="tab2" class="tab-content">
+    <div class="bg-gradient-to-br from-blue-50 to-purple-50 p-6 rounded-2xl mx-4 mb-6 shadow-lg">
+      <div class="space-y-6 text-gray-800 text-sm leading-relaxed">
+        
+        <!-- Características Principais -->
+        <div class="bg-white p-4 rounded-xl shadow-md">
+          <h3 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+            <span class="bg-gradient-to-r from-blue-500 to-purple-500 text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3">⚡</span>
+            Características Principais
+          </h3>
+          <p class="text-gray-700 leading-relaxed">
+            A <strong class="text-blue-600">Smart TV 40 Polegadas Full HD</strong> oferece uma experiência visual imersiva com sua tela de alta definição. Desfrute de cores vibrantes e detalhes nítidos em cada cena, ideal para filmes, séries e jogos. Equipada com <strong class="text-blue-600">Wi-Fi integrado e sistema operacional inteligente</strong>. para acesso fácil a aplicativos de streaming.
+          </p>
+        </div>
+
+        <!-- Portabilidade -->
+        <div class="bg-white p-4 rounded-xl shadow-md">
+          <h3 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+            <span class="bg-gradient-to-r from-green-500 to-teal-500 text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3">🍽️</span>
+            Funções e Acessórios Completos
+          </h3>
+          <p class="text-gray-700 leading-relaxed">
+            <strong class="text-green-600">Acesso a plataformas de streaming</strong> como Netflix, YouTube e Amazon Prime Video diretamente na sua TV. Conecte seus dispositivos via <strong class="text-green-600">HDMI e USB</strong> e espelhe a tela do seu smartphone ou tablet com facilidade. Controle por voz e integração com assistentes virtuais para uma experiência ainda mais prática.
+          </p>
+        </div>
+
+        <!-- Qualidade de Som -->
+        <div class="bg-white p-4 rounded-xl shadow-md">
+          <h3 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+            <span class="bg-gradient-to-r from-red-500 to-pink-500 text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3">📺</span>
+            Qualidade de Imagem e Áudio Premium
+          </h3>
+          <p class="text-gray-700 leading-relaxed">
+            <strong class="text-red-600">Tecnologia de aprimoramento de imagem</strong> que otimiza brilho, contraste e cores em tempo real. O <strong class="text-red-600">sistema de áudio integrado</strong> oferece som claro e envolvente, transformando sua sala em um verdadeiro cinema. Desfrute de uma qualidade sonora que complementa perfeitamente a excelência visual.
+          </p>
+        </div>
+
+        <!-- Especificações Técnicas -->
+        <div class="bg-gradient-to-r from-gray-800 to-gray-900 p-4 rounded-xl text-white">
+          <h3 class="text-lg font-bold mb-3 flex items-center">
+            <span class="bg-yellow-500 text-gray-900 w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold mr-3">⚡</span>
+            Especificações Técnicas
+          </h3>
+          <div class="grid grid-cols-2 gap-3 text-sm">
+            <div class="flex justify-between">
+              <span class="text-gray-300">Polegadas:</span>
+              <span class="font-semibold">40</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-gray-300">Resolução</span>
+              <span class="font-semibold">Full HD 1080</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-gray-300">Conexão</span>
+              <span class="font-semibold">WI-FI, HDMI, USB</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-gray-300">Sistema:</span>
+              <span class="font-semibold">Smart Tv OS</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-gray-300">Recurso:</span>
+              <span class="font-semibold">Controle de voz, APPS</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-gray-300">Audio:</span>
+              <span class="font-semibold">Estério Integrado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-gradient-to-br from-gray-50 to-gray-100 mx-auto rounded-2xl shadow-xl p-6 text-sm" style="padding-bottom: 6em; margin-top: 1em;">
+    <!-- Header do Footer -->
+    <div class="text-center mb-6">
+      <h3 class="text-xl font-bold text-gray-800 mb-2">Tech Store</h3>
+      <p class="text-gray-600">Sua loja de eletrônicos de confiança</p>
+    </div>
+
+    <!-- Dropdown Items -->
+    <div class="space-y-3">
+      <details class="group bg-white rounded-xl shadow-md border border-gray-200">
+        <summary class="cursor-pointer font-semibold flex justify-between items-center p-4 text-gray-800 hover:bg-gray-50 rounded-xl transition-colors">
+          <span class="flex items-center">
+            <span class="bg-blue-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold mr-3">🛍️</span>
+            Começar a Comprar
+          </span>
+          <span class="text-gray-400 group-open:rotate-180 transition-transform">▾</span>
+        </summary>
+        <ul class="px-4 pb-4 text-gray-600 space-y-2">
+          <li><a href="index.html" class="hover:text-blue-600 transition-colors">Mais Vendidos</a></li>
+          <li><a href="index.html" class="hover:text-blue-600 transition-colors">Novidades</a></li>
+        </ul>
+      </details>
+
+      <details class="group bg-white rounded-xl shadow-md border border-gray-200">
+        <summary class="cursor-pointer font-semibold flex justify-between items-center p-4 text-gray-800 hover:bg-gray-50 rounded-xl transition-colors">
+          <span class="flex items-center">
+            <span class="bg-green-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold mr-3">💰</span>
+            Ganhe Dinheiro Conosco
+          </span>
+          <span class="text-gray-400 group-open:rotate-180 transition-transform">▾</span>
+        </summary>
+        <ul class="px-4 pb-4 text-gray-600 space-y-2">
+          <li><a href="index.html" class="hover:text-green-600 transition-colors">Programa de Afiliados</a></li>
+          <li><a href="index.html" class="hover:text-green-600 transition-colors">Programa de Criadores</a></li>
+        </ul>
+      </details>
+
+      <details class="group bg-white rounded-xl shadow-md border border-gray-200">
+        <summary class="cursor-pointer font-semibold flex justify-between items-center p-4 text-gray-800 hover:bg-gray-50 rounded-xl transition-colors">
+          <span class="flex items-center">
+            <span class="bg-purple-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold mr-3">🏢</span>
+            Informações da Empresa
+          </span>
+          <span class="text-gray-400 group-open:rotate-180 transition-transform">▾</span>
+        </summary>
+        <ul class="px-4 pb-4 text-gray-600 space-y-2">
+          <li><a href="index.html" class="hover:text-purple-600 transition-colors">Sobre Nós</a></li>
+          <li><a href="index.html" class="hover:text-purple-600 transition-colors">Carreiras</a></li>
+        </ul>
+      </details>
+
+      <details class="group bg-white rounded-xl shadow-md border border-gray-200">
+        <summary class="cursor-pointer font-semibold flex justify-between items-center p-4 text-gray-800 hover:bg-gray-50 rounded-xl transition-colors">
+          <span class="flex items-center">
+            <span class="bg-orange-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold mr-3">🎧</span>
+            Suporte ao Cliente
+          </span>
+          <span class="text-gray-400 group-open:rotate-180 transition-transform">▾</span>
+        </summary>
+        <ul class="px-4 pb-4 text-gray-600 space-y-2">
+          <li><a href="index.html" class="hover:text-orange-600 transition-colors">Central de Ajuda</a></li>
+          <li><a href="index.html" class="hover:text-orange-600 transition-colors">Contato</a></li>
+        </ul>
+      </details>
+
+      <details class="group bg-white rounded-xl shadow-md border border-gray-200">
+        <summary class="cursor-pointer font-semibold flex justify-between items-center p-4 text-gray-800 hover:bg-gray-50 rounded-xl transition-colors">
+          <span class="flex items-center">
+            <span class="bg-red-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold mr-3">📋</span>
+            Políticas e Legais
+          </span>
+          <span class="text-gray-400 group-open:rotate-180 transition-transform">▾</span>
+        </summary>
+        <ul class="px-4 pb-4 text-gray-600 space-y-2">
+          <li><a href="index.html" class="hover:text-red-600 transition-colors">Política de Privacidade</a></li>
+          <li><a href="index.html" class="hover:text-red-600 transition-colors">Termos de Uso</a></li>
+        </ul>
+      </details>
+    </div>
+
+    <!-- Bottom Icons -->
+    <div class="mt-6 pt-4 border-t border-gray-200">
+      <div class="flex items-center justify-center gap-6 mb-4">
+        <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold">🚚 Frete Grátis</span>
+        <span class="bg-pink-100 text-pink-700 px-3 py-1 rounded-full text-xs font-semibold">🎁 Ofertas para Novos Clientes</span>
+      </div>
+      <div class="flex items-center justify-center gap-4">
+        <img src="images/Google_Play_Store_badge_EN.svg" class="w-24 hover:scale-105 transition-transform" alt="Google Play">
+        <img src="images/download-on-the-app-store.svg" class="w-24 hover:scale-105 transition-transform" alt="App Store">
+      </div>
+    </div>
+  </footer>
+
+  <!-- Footer Fixo -->
+  <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 shadow-md px-4 py-2 flex items-center justify-between z-50">
+    <!-- Ícones lado esquerdo -->
+    <div class="flex items-center gap-6">
+      <!-- Loja -->
+      <div class="flex flex-col items-center text-xs text-gray-600">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mb-0.5" fill="none" viewbox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3"></path>
+        </svg>
+        Loja
+        <!-- Loja -->
+      </div>
+
+      <!-- Chat -->
+      <div class="flex flex-col items-center text-xs text-gray-600">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mb-0.5" fill="none" viewbox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.77 9.77 0 01-3.39-.57l-4.5 1.07 1.08-3.24C4.37 15.93 3 14.08 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+        </svg>
+        Chat
+        <!-- Chat -->
+      </div>
+    </div>
+
+    <!-- Botões lado direito -->
+    <div class="flex gap-2" style="display: contents;">
+      <button class="bg-gray-100 text-black px-4 py-1.5 text-sm rounded-full font-medium" style="border-radius: 10px;">
+        Avaliações do<br>Produto
+      </button>
+
+      <!-- BOTÃO -->
+      <a onclick="abrirModal()" class="cursor-pointer text-white px-6 py-2 text-sm rounded-full font-bold shadow-lg transform hover:scale-105 transition-all duration-200" style="background: linear-gradient(45deg, #ff0050, #ff0050); text-transform: uppercase; border-radius: 25px; text-align: center; line-height: 2.5em; box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);">
+        🛒 Comprar
+      </a>
+    </div>
+  </div>
+
+  <style type="text/css">
+    .swiper-button-next, .swiper-button-prev {
+      display: none!important;
+    }
+  </style>
+
+  <!-- MODAL -->
+  <div id="meuModal" class="fixed inset-0 bg-black bg-opacity-60 flex items-end justify-center z-50 hidden backdrop-blur-sm">
+    <div class="bg-white p-6 rounded-t-3xl w-full max-w-md relative shadow-2xl" style="overflow-y: auto; max-height: 70%; border-top-left-radius: 24px; border-top-right-radius: 24px;">
+      <!-- BOTÃO FECHAR -->
+      <button onclick="fecharModal()" class="absolute top-4 right-4 bg-gray-100 hover:bg-red-100 text-gray-600 hover:text-red-600 w-8 h-8 rounded-full flex items-center justify-center text-lg font-bold transition-all duration-200">×</button>
+
+
+      <div style="display: inline-flex;">
+        <div style="width: 40%; margin-right: 1em;">
+          <!-- IMAGEM -->
+          <img src="images/airfry1.avif" alt="Produto" class="w-full rounded-md mb-4 shadow-sm" id="img-solts">
+        </div>
+
+        <div style="width: 50%; text-align: left;">
+          <!-- TÍTULO -->
+          <h2 id="div_ors_1" style="display: none;" class="text-lg font-semibold text-center text-gray-800 mb-1">Fritadeira Elétrica Sem Óleo Air Fryer Oven 2 em 1 Mondial AFON-12L-BI 12L Digital – Preta/Inox</h2>
+
+          <!-- PREÇO ATUAL -->
+          <p id="div_ors_3" style="font-weight: 500; text-align: left;" class="text-center text-2xl font-extrabold text-rose-600 mb-1">R$ 78.90</p>
+
+          <!-- PREÇO ANTIGO -->
+          <p style="text-align: left;" class="text-center text-sm text-gray-500 line-through mb-1"><span id="div_ors_2">R$ 559.90</span> <span id="div_ors_5" class="inline-block bg-rose-100 text-rose-600 text-xs font-semibold px-2 py-1 rounded">- 82%</span></p>
+
+          <!-- DESCONTO -->
+          <p style="display: none;" class="text-center text-xs text-green-600 font-bold mb-4">Desconto de 71%</p>
+
+          <span class="inline-block bg-green-100 text-green-600 text-xs font-semibold px-2 py-1 rounded">
+            Frete grátis
+          </span>
+
+
+        </div>
+      </div>
+
+
+      <div class="chatsw" style="margin-top: 1em; margin-bottom: 1em; ">
+        <h3 class="text-lg font-bold mb-2">Polegadas</h3>
+<div class="grid grid-cols-2 md:grid-cols-2 gap-3">
+    <div style="display: inline-flex; width: 100%; align-items: center; justify-content: center; color: #333;" onclick="selecionarVariacao(this, 'cor')" class="p-4 border-2 border-gray-200 rounded-xl bg-white shadow-md text-sm cursor-pointer transition-all hover:shadow-lg hover:border-pink-300 group" data-tipo="cor" data-titulo="Fritadeira Elétrica Sem Óleo Air Fryer Oven 2 em 1 Mondial AFON-12L-BI 12L Digital – Preta/Inox" data-preco="78,90" data-preco_comparacao="759,90" data-desconto="82" data-link="https://pagamento.tiktkshop.com.br/checkout?product=fc2588d4-85d8-11f0-986a-46da4690ad53" data-img="airfry1.avif">
+    
+    <p class="font-bold text-gray-700 group-hover:text-blue-700 mb-1">32 Polegadas</p>
+</div><div style="display: inline-flex; width: 100%; align-items: center; justify-content: center; color: #333;" onclick="selecionarVariacao(this, 'cor')" class="p-4 border-2 border-gray-200 rounded-xl bg-white shadow-md text-sm cursor-pointer transition-all hover:shadow-lg hover:border-pink-300 group" data-tipo="cor" data-titulo="Fritadeira Elétrica Sem Óleo Air Fryer Oven 2 em 1 Mondial AFON-12L-BI 12L Digital – Preta/Inox" data-preco="87,90" data-preco_comparacao="959,90" data-desconto="82" data-link="https://pagamento.tiktkshop.com.br/checkout?product=1ce6ffbe-b006-11f0-b47c-46da4690ad53" data-img="airfry1.avif">
+    
+
+    <p class="font-bold text-gray-700 group-hover:text-blue-700 mb-1">40 Polegadas</p>
+</div>
+</div>
+        <!-- VARIACAO_2 -->
+        <script>
+          function selecionarVariacao(el, tipo) {
+            // 1. Remove destaque dos outros do mesmo tipo
+            document.querySelectorAll(`[data-tipo='${tipo}']`).forEach(item => {
+              item.classList.remove('border-rose-600', 'ring-2', 'ring-rose-300');
+            });
+
+            // 2. Adiciona destaque ao atual
+            el.classList.add('border-rose-600', 'ring-2', 'ring-rose-300');
+
+            console.log(el.dataset.img);
+
+            // 3. Pega os dados
+            const titulo = el.dataset.titulo;
+            const preco = el.dataset.preco;
+            const preco_comparacao = el.dataset.preco_comparacao;
+            const desconto = el.dataset.desconto;
+            const link = el.dataset.link;
+
+            // 4. Atualiza as divs (ajuste os IDs conforme sua estrutura real)
+            const div1 = document.getElementById('div_ors_1');
+            const div2 = document.getElementById('div_ors_3');
+            const div3 = document.getElementById('div_ors_2');
+            const div4 = document.getElementById('div_ors_5');
+            const div5 = document.getElementById('div_ors_4'); // opcional para atualizar href
+            const div6 = document.getElementById('img-solts'); // opcional para atualizar href
+
+            
+
+            if (div1) div1.innerText = titulo;
+            if (div2) div2.innerText = 'R$ ' + preco;
+            if (div3) div3.innerText = 'R$ ' + preco_comparacao;
+            if (div4) div4.innerText = ""+desconto+"%";
+            if (div5) div5.href = link;
+            if (div6) div6.src = "images/"+el.dataset.img+"";
+          }
+        </script>
+      </div>
+      <div style="display: block; width: 100%; margin-top: 0.5em;">
+        <a href="https://tiktkshop.com.br/smart-tv/nOzxZooP4vOZJ07" id="div_ors_4" style="width: 100%; text-align: center; display: block;" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl shadow-lg transform hover:scale-105 transition-all duration-200">Comprar Agora</a>
+      </div>
+    </div>
+  </div>
+
+  <style>
+  .chatsw div {
+    text-align: center;
+  }
+  </style>
+
+  <!-- SCRIPT -->
+  <script>
+  function abrirModal() {
+    document.getElementById('meuModal').classList.remove('hidden');
+    document.body.style.overflow = 'hidden'; // impede rolagem
+  }
+
+  function fecharModal() {
+    document.getElementById('meuModal').classList.add('hidden');
+    document.body.style.overflow = ''; // libera rolagem
+  }
+  </script>
+
+
+
+  <script>
+    // const buttons = document.querySelectorAll('.tab-button');
+    // const contents = document.querySelectorAll('.tab-content');
+
+    // buttons.forEach(btn => {
+    //   btn.addEventListener('click', () => {
+    //     // Remove ativo de todos
+    //     buttons.forEach(b => {
+    //       b.classList.remove('text-black', 'font-semibold', 'tab-active');
+    //       b.classList.add('text-gray-500');
+    //     });
+    //     contents.forEach(c => c.classList.add('hidden'));
+
+    //     // Ativa selecionado
+    //     btn.classList.remove('text-gray-500');
+    //     btn.classList.add('text-black', 'font-semibold', 'tab-active');
+    //     document.getElementById(btn.dataset.tab).classList.remove('hidden');
+    //   });
+    // });
+  </script>
+
+  <script>
+    const thumbSwiper = new Swiper(".thumb-swiper", {
+      spaceBetween: 10,
+      slidesPerView: 5,
+      freeMode: true,
+      watchSlidesProgress: true,
+    });
+
+    const mainSwiper = new Swiper(".main-swiper", {
+      loop: false,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      thumbs: {
+        swiper: thumbSwiper,
+      },
+      on: {
+        slideChange: function () {
+          document.getElementById("counter").textContent = (mainSwiper.realIndex + 1).toString() + "/" + 9;
+        }
+      }
+    });
+  </script>
+
+  <script>
+    feather.replace();
+  </script>
+
+</body></html>
